@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Xác thực</title>
+<style>
+body{
+    font-family:Arial;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+.box{
+    width:320px;
+    text-align:center;
+}
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+button{
+    padding:10px 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Nhập mật khẩu</h2>
+
+    <input type="password" id="password">
+
+    <button onclick="login()">Xác nhận</button>
+
+    <p id="msg" style="color:red"></p>
+</div>
+
+<script>
+function login(){
+
+    const password = document.getElementById("password").value;
+
+    if(password === "123456"){
+        window.location.href="https://google.com";
+    }else{
+        document.getElementById("msg").innerText="Sai mật khẩu";
+    }
+
+}
+</script>
+
+</body>
+</html>
